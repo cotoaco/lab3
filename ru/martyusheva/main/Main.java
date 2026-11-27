@@ -115,7 +115,8 @@ public class Main {
                 tree.add(1);
                 tree.add(2);
 
-                System.out.println("Дерево после добавления: " + tree);
+                System.out.println("Дерево после добавления: ");
+                System.out.println(tree);
 
                 System.out.print("\nВведите число для поиска: ");
                 int searchValue = scanner.nextInt();
@@ -131,7 +132,8 @@ public class Main {
 
                 tree.remove(removeValue);
 
-                System.out.println("Дерево после удаления: " + tree);
+                System.out.println("Дерево после удаления: ");
+                System.out.println(tree);
 
                 break;
             case 3:

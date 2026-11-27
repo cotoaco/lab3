@@ -65,4 +65,38 @@ public class BinarySearchTree {
 
         return node;
     }
+    @Override
+    public String toString() {
+        if (root == null) {
+            return "Дерево пустое";
+        }
+
+        StringBuilder sb = new StringBuilder();
+        printTree(root, "", true, sb);
+        return sb.toString();
+    }
+
+    private void printTree(TreeNode node, String prefix,
+                           boolean isLast, StringBuilder sb) {
+        if (node == null) {
+            return;
+        }
+
+        sb.append(prefix)
+                .append(isLast ? "└── " : "├── ")
+                .append(node.value)
+                .append("\n");
+
+        if (node.left != null || node.right != null) {
+            if (node.left != null) {
+                printTree(node.left, prefix + (isLast ? "    " : "│   "),
+                        node.right == null, sb);
+            }
+
+            if (node.right != null) {
+                printTree(node.right, prefix + (isLast ? "    " : "│   "),
+                        true, sb);
+            }
+        }
+    }
 }
