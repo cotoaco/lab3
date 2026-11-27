@@ -1,4 +1,4 @@
-package ru.student.tree;
+package ru.martyusheva.tree;
 
 public class BinarySearchTree {
     private TreeNode root;

@@ -1,10 +1,10 @@
 
-package ru.student.geometry;
+package ru.martyusheva.geometry;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import ru.student.util.Measurable;
+import ru.martyusheva.util.Measurable;
 
 public class PolygonalChain implements HasPolygonalChain, Measurable {
 

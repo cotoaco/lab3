@@ -1,5 +1,5 @@
-package ru.student.geometry;
-import ru.student.util.Measurable;
+package ru.martyusheva.geometry;
+import ru.martyusheva.util.Measurable;
 
 public class Line implements HasPolygonalChain, Measurable{
 

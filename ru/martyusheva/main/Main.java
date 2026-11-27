@@ -1,17 +1,17 @@
-package ru.student.main;
+package ru.martyusheva.main;
 import static java.lang.Integer.parseInt;
 import static java.lang.Math.pow;
-import ru.student.geometry.Circle;
-import ru.student.geometry.Rectangle;
-import ru.student.geometry.Square;
-import ru.student.geometry.Triangle;
-import ru.student.geometry.Point;
-import ru.student.tree.BinarySearchTree;
-import ru.student.geometry.PolygonalChain;
-import ru.student.geometry.Line;
-import ru.student.util.LengthUtils;
-import ru.student.geometry.ClosedPolygonalChain;
-import ru.student.util.PolygonalChainUtils;
+import ru.martyusheva.geometry.Circle;
+import ru.martyusheva.geometry.Rectangle;
+import ru.martyusheva.geometry.Square;
+import ru.martyusheva.geometry.Triangle;
+import ru.martyusheva.geometry.Point;
+import ru.martyusheva.tree.BinarySearchTree;
+import ru.martyusheva.geometry.PolygonalChain;
+import ru.martyusheva.geometry.Line;
+import ru.martyusheva.util.LengthUtils;
+import ru.martyusheva.geometry.ClosedPolygonalChain;
+import ru.martyusheva.util.PolygonalChainUtils;
 
 import java.util.Scanner;
 

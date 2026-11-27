@@ -1,4 +1,4 @@
-package ru.student.util;
+package ru.martyusheva.util;
 
 public class LengthUtils {
 

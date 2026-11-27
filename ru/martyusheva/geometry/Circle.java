@@ -1,4 +1,4 @@
-package ru.student.geometry;
+package ru.martyusheva.geometry;
 
 public class Circle extends Figure{
 

@@ -1,4 +1,4 @@
-package ru.student.geometry;
+package ru.martyusheva.geometry;
 import java.lang.Math;
 
 public class Triangle extends Figure implements HasPolygonalChain{

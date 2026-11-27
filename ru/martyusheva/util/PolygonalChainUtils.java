@@ -1,6 +1,6 @@
-package ru.student.util;
+package ru.martyusheva.util;
 
-import ru.student.geometry.*;
+import ru.martyusheva.geometry.*;
 
 public class PolygonalChainUtils {
     public static PolygonalChain merge(HasPolygonalChain... objects) {
